@@ -1,0 +1,47 @@
+# -----------------------------
+# Python Bytecode & Cache
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual Environments
+# -----------------------------
+venv/
+env/
+.venv/
+ENV/
+*.venv
+
+# -----------------------------
+# Distribution / Packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# Logs / Temporary Files
+# -----------------------------
+*.log
+*.tmp
+*.temp
+*.out
+
+# -----------------------------
+# Jupyter Notebooks Checkpoints
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Other OS-Specific Files
+# -----------------------------
+.DS_Store
+*.MP4
+*.mp4
+Thumbs.db
+rsa-key
+rsa-key.pub
+openai-api-key.txt
